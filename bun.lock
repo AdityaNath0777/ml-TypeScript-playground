@@ -2,7 +2,7 @@
   "lockfileVersion": 1,
   "workspaces": {
     "": {
-      "name": "ml-js",
+      "name": "ml-typescript-playground",
       "devDependencies": {
         "@types/bun": "latest",
       },

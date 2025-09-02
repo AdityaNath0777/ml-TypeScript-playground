@@ -1,5 +1,5 @@
 {
-  "name": "ml-TypeScript-playground",
+  "name": "ml-typescript-playground",
   "module": "index.ts",
   "type": "module",
   "private": true,
