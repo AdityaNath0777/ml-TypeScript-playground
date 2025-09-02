@@ -96,8 +96,8 @@ class LinearRegression {
 
 
 // --- Example Usage ---
-const dfX = [1, 2, 3, 4, 5, 6];
-const dfY = [2, 4, 6, 8, 10, 12];
+const dfX = [1, 2, 3, 4, 5, 76];
+const dfY = [2, 4, 6, 8, 10, 130];
 
 try {
   const lrModel = new LinearRegression();
